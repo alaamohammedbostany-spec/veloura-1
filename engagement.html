@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engagement Collection | Veloura Atelier</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="engagement-page">
+
+<!-- ================= NAVBAR (PERFECTLY MATCHED WITH ALL PAGES) ================= -->
+<nav class="navbar navbar-expand-lg custom-navbar fixed-top transitions" id="navbar">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand logo" href="index.html">
+      Veloura Atelier
+    </a>
+
+    <!-- Right Controls (Cart & Toggle combined for perfect mobile view) -->
+    <div class="d-flex align-items-center gap-3 order-lg-last">
+      
+      <!-- Cart -->
+      <a href="cart.html" class="cart-icon position-relative text-decoration-none" aria-label="Shopping Cart">
+        <span class="fs-5">🛒</span>
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark cart-count">
+          2
+        </span>
+      </a>
+
+      <!-- Navbar Toggler -->
+      <button class="navbar-toggler custom-toggler border-0"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="toggler-icon-bar"></span>
+        <span class="toggler-icon-bar"></span>
+        <span class="toggler-icon-bar"></span>
+      </button>
+
+    </div>
+
+    <!-- Menu Links -->
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center gap-2">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="wedding.html">wedding</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="engagement.html">engagement</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="evening.html">evening</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<main>
+  <!-- ================= ENGAGEMENT COLLECTION HERO ================= -->
+  <section class="about-hero position-relative d-flex align-items-center justify-content-center text-center overflow-hidden bg-dark text-white" 
+           style="min-height: 50vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/engagement.jpg') center/cover;">
+    
+    <div class="about-content position-relative z-2 container px-4 mt-5">
+      <span class="text-uppercase tracking-widest small text-secondary d-block mb-2">The Soirée Line</span>
+      <h1 class="display-4 fw-bold text-uppercase tracking-wider mb-2" style="font-family: 'Playfair Display', serif;">
+        Engagement Dresses
+      </h1>
+      <p class="lead fst-italic opacity-75 fs-6 mb-0" style="font-family: 'Playfair Display', serif;">
+        Vibrant color palettes and modern tailoring for your special step
+      </p>
+    </div>
+
+  </section>
+
+  <!-- ================= PRODUCTS GRID ================= -->
+  <section class="dresses-section container py-5 my-4">
+    <div class="row g-4 justify-content-center">
+
+      <!-- DRESS 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement1.jpg" class="w-100 img-fluid" alt="Engagement Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Engagement Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Elegant dress infused with rich modern styling.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">3200 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">S - M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Engagement Dress', 3200, 'images/engagement1.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement2.jpg" class="w-100 img-fluid" alt="Luxury White Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Luxury White Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Luxury high-end white engagement dress design.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">4100 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">M - L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Luxury White Dress', 4100, 'images/engagement2.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement3.jpg" class="w-100 img-fluid" alt="Royal Blue Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Royal Blue Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Deep royal blue statement dress made with premium soft fabric.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">3500 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">S - M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Royal Blue Dress', 3500, 'images/engagement3.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 4 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement4.jpg" class="w-100 img-fluid" alt="Elegant White Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Elegant Lace White</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Elegant structured white dress detailed with luxury lace.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">3800 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Elegant White Dress', 3800, 'images/engagement4.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 5 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement5.jpg" class="w-100 img-fluid" alt="Soft Purple Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Soft Purple Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Graceful, soft violet hue tailored for effortless elegance.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">3300 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">S - M - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Soft Purple Dress', 3300, 'images/engagement5.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 6 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement6.jpg" class="w-100 img-fluid" alt="Classic Pink Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Classic Pink Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">A classic, feminine design for a traditional engagement vibe.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">3000 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">S - M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Classic Pink Dress', 3000, 'images/engagement6.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 7 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement7.jpg" class="w-100 img-fluid" alt="Luxury Silver Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Luxury Silver Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Intricate metallic silver piece embedded with sparkling highlights.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">4500 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">M - L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Luxury Silver Dress', 4500, 'images/engagement7.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 8 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement8.jpg" class="w-100 img-fluid" alt="Modern Red Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Modern Red Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">A striking and fierce red contemporary engagement look.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">3600 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">S - M - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Modern Red Dress', 3600, 'images/engagement8.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 9 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement9.jpg" class="w-100 img-fluid" alt="Elegant Green Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Elegant Green Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Deep emerald green dress shaped for true atelier prominence.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">3400 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Elegant Green Dress', 3400, 'images/engagement9.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 10 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement10.jpg" class="w-100 img-fluid" alt="Golden Queen Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Golden Queen Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Regal golden gown detailed with structured corset tailoring.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">5000 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Golden Queen Dress', 5000, 'images/engagement10.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 11 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement11.jpg" class="w-100 img-fluid" alt="Soft Beige Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Soft Beige Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Minimalist and classy nude/beige silhouette for sleek receptions.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">3100 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">S - M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Soft Beige Dress', 3100, 'images/engagement11.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRESS 12 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border shadow-sm overflow-hidden h-100 d-flex flex-column text-center">
+          <div class="img-zoom-container overflow-hidden">
+            <img src="images/engagement12.jpg" class="w-100 img-fluid" alt="Luxury Princess Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Luxury Princess Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Flared ballgown princess-cut tailored for grand celebrations.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">5300 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px;">M - L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small" onclick="addToCart('Luxury Princess Dress', 5300, 'images/engagement12.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER (SAME AS ALL PAGES) ================= -->
+<footer class="bg-dark text-white py-4 text-center">
+  <div class="container">
+    <p class="mb-0 small text-white-50">© 2026 Veloura Atelier | All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- JS Script Links -->
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Navbar Scroll Effect Script -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const nav = document.getElementById("navbar");
+    
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 50) {
+        nav.classList.add("scrolled", "shadow-sm");
+      } else {
+        nav.classList.remove("scrolled", "shadow-sm");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

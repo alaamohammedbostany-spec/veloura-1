@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veloura Atelier | Luxury Handcrafted Dresses</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght=0,500;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+
+<nav class="navbar navbar-expand-lg custom-navbar fixed-top transitions" id="navbar">
+  <div class="container">
+
+    <a class="navbar-brand logo" href="index.html">
+      Veloura Atelier
+    </a>
+
+    <div class="d-flex align-items-center gap-3 order-lg-last">
+      
+      <a href="cart.html" class="cart-icon position-relative text-decoration-none" aria-label="Shopping Cart">
+        <span class="fs-5">🛒</span>
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark cart-count">
+          0
+        </span>
+      </a>
+
+      <button class="navbar-toggler custom-toggler border-0"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="toggler-icon-bar"></span>
+        <span class="toggler-icon-bar"></span>
+        <span class="toggler-icon-bar"></span>
+      </button>
+
+    </div>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center gap-2">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="collections.html">Collections</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="services.html">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<main>
+  <section class="hero position-relative d-flex align-items-center justify-content-center text-center overflow-hidden" style="min-height: 100vh;">
+    
+    <video autoplay muted loop playsinline class="bg-video position-absolute top-0 start-0 w-100 h-100 object-fit-cover z-0">
+      <source src="video/video.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-fade position-absolute top-0 start-0 w-100 h-100 z-1" style="background: linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.3) 100%);"></div>
+    <div class="overlay position-absolute top-0 start-0 w-100 h-100 z-1" style="background-color: rgba(0, 0, 0, 0.25);"></div>
+
+    <div class="hero-content position-relative z-2 container text-white px-4">
+      <h1 class="display-2 fw-bold text-uppercase tracking-wider mb-2" style="font-family: 'Playfair Display', serif;">
+        Veloura Atelier
+      </h1>
+      <p class="lead fst-italic mb-5 opacity-75 fs-4" style="font-family: 'Playfair Display', serif;">
+        Elegance in Every Stitch
+      </p>
+      
+      <a href="collections.html" class="btn btn-outline-light btn-lg px-5 py-3 rounded-0 text-uppercase tracking-wide transition-all hero-btn" 
+         style="font-size: 0.9rem; font-weight: 500; border-width: 1.5px;">
+        Explore Collection
+      </a>
+    </div>
+
+  </section>
+
+  <section class="collections py-5 bg-light">
+    <div class="container py-4">
+
+      <div class="section-title text-center mb-5">
+        <span class="text-muted text-uppercase tracking-widest small d-block mb-2">Luxury Collection</span>
+        <h2 class="display-5 fw-bold position-relative pb-3 d-inline-block">Featured Dresses</h2>
+        <p class="text-muted col-md-6 mx-auto mt-3">Discover handcrafted luxury dresses designed with modern glamour and timeless elegance.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="dress-card h-100 bg-white shadow-sm overflow-hidden border-0 transition-all">
+            <div class="img-zoom-container overflow-hidden">
+              <img src="images/dress1.jpg" class="img-fluid w-100" alt="Royal Wedding Dress - Luxurious bridal gown">
+            </div>
+            <div class="p-4 text-center">
+              <h3 class="h5 fw-bold mb-2">Royal Wedding Dress</h3>
+              <p class="text-muted small">Luxurious bridal gown with timeless elegance.</p>
+              <a href="collections.html" class="btn btn-link text-dark text-decoration-none fw-medium text-uppercase small mt-2">View Details →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="dress-card h-100 bg-white shadow-sm overflow-hidden border-0 transition-all">
+            <div class="img-zoom-container overflow-hidden">
+              <img src="images/dress2.jpg" class="img-fluid w-100" alt="Elegant Evening Dress - Sophisticated evening wear">
+            </div>
+            <div class="p-4 text-center">
+              <h3 class="h5 fw-bold mb-2">Elegant Evening Dress</h3>
+              <p class="text-muted small">Sophisticated evening wear for special moments.</p>
+              <a href="collections.html" class="btn btn-link text-dark text-decoration-none fw-medium text-uppercase small mt-2">View Details →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="dress-card h-100 bg-white shadow-sm overflow-hidden border-0 transition-all">
+            <div class="img-zoom-container overflow-hidden">
+              <img src="images/dress3.jpg" class="img-fluid w-100" alt="Luxury Engagement Dress - Modern glamour">
+            </div>
+            <div class="p-4 text-center">
+              <h3 class="h5 fw-bold mb-2">Luxury Engagement Dress</h3>
+              <p class="text-muted small">Modern glamour crafted with premium fabrics.</p>
+              <a href="collections.html" class="btn btn-link text-dark text-decoration-none fw-medium text-uppercase small mt-2">View Details →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about py-5 text-center bg-dark text-white position-relative" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/about-bg.jpg') center/cover;">
+    <div class="container py-5">
+      <div class="col-md-8 mx-auto">
+        <span class="text-uppercase tracking-widest small text-secondary d-block mb-2">Our Story</span>
+        <h2 class="display-5 fw-bold mb-3">Crafting Dreams Into Reality</h2>
+        <p class="lead text-light-50 mb-4">We design luxury fashion pieces with precision, passion, and unparalleled elegance tailored just for you.</p>
+        <a href="about.html" class="btn btn-outline-light px-4 py-2 rounded-0 text-uppercase tracking-wide">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services py-5">
+    <div class="container py-4">
+
+      <div class="section-title text-center mb-5">
+        <span class="text-muted text-uppercase tracking-widest small d-block mb-2">What We Offer</span>
+        <h2 class="display-5 fw-bold">Our Premium Services</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="service-card p-4 text-center h-100 border rounded-0 transition-all">
+            <div class="service-icon fs-1 mb-3 text-warning">👰</div>
+            <h3 class="h5 fw-bold mb-3">Bridal Dresses</h3>
+            <p class="text-muted small mb-0">Elegant wedding gowns tailored perfectly for your unforgettable and magical moments.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="service-card p-4 text-center h-100 border rounded-0 transition-all">
+            <div class="service-icon fs-1 mb-3 text-warning">✨</div>
+            <h3 class="h5 fw-bold mb-3">Custom Design</h3>
+            <p class="text-muted small mb-0">Unique high-end couture creations designed distinctively for every individual client.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="service-card p-4 text-center h-100 border rounded-0 transition-all">
+            <div class="service-icon fs-1 mb-3 text-warning">🧵</div>
+            <h3 class="h5 fw-bold mb-3">Premium Fabrics</h3>
+            <p class="text-muted small mb-0">Selection of the highest-quality materials combined with luxury professional finishing.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="testimonials py-5 bg-light">
+    <div class="container py-4">
+
+      <div class="section-title text-center mb-5">
+        <span class="text-muted text-uppercase tracking-widest small d-block mb-2">Testimonials</span>
+        <h2 class="display-5 fw-bold">Client Reviews</h2>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-5">
+          <div class="testimonial-box p-4 bg-white shadow-sm border-start border-warning border-3 h-100">
+            <p class="fst-italic text-muted">"Absolutely stunning designs and incredible quality. The attention to detail is mind-blowing!"</p>
+            <h4 class="h6 fw-bold mb-0 text-uppercase tracking-wide mt-3">- Sarah M.</h4>
+          </div>
+        </div>
+
+        <div class="col-md-5">
+          <div class="testimonial-box p-4 bg-white shadow-sm border-start border-warning border-3 h-100">
+            <p class="fst-italic text-muted">"Perfect fit and amazing personal service. They truly made me feel like royalty on my special day."</p>
+            <h4 class="h6 fw-bold mb-0 text-uppercase tracking-wide mt-3">- Emily R.</h4>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact py-5 text-center">
+    <div class="container py-4">
+
+      <div class="col-md-6 mx-auto">
+        <span class="text-muted text-uppercase tracking-widest small d-block mb-2">Contact Us</span>
+        <h2 class="display-5 fw-bold mb-3">Book Your Appointment</h2>
+        <p class="text-muted mb-4">Let us help you discover and style your perfect luxury dress.</p>
+        
+        <div class="d-flex flex-column gap-2 justify-content-center mb-4">
+          <span class="fw-medium">📧 Email: <a href="mailto:velouraatelier@gmail.com" class="text-dark text-decoration-none border-bottom">velouraatelier@gmail.com</a></span>
+          <span class="fw-medium">📞 Phone: <a href="tel:+201100000000" class="text-dark text-decoration-none">+20 110 000 0000</a></span>
+        </div>
+
+        <a href="contact.html" class="btn btn-dark btn-lg px-5 py-3 rounded-0 text-uppercase tracking-wide">
+          Contact Now
+        </a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="bg-dark text-white py-4 text-center">
+  <div class="container">
+    <p class="mb-0 small text-white-50">© 2026 Veloura Atelier | All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    // 1. قراءة السلة الكاش من المتصفح
+    const savedCart = localStorage.getItem("cart");
+    let totalCount = 0;
+
+    if (savedCart) {
+      try {
+        const cartItems = JSON.parse(savedCart);
+        if (Array.isArray(cartItems)) {
+          // 2. حساب إجمالي الفساتين المضافة بدقة
+          totalCount = cartItems.reduce((sum, item) => sum + (item.quantity || 1), 0);
+        }
+      } catch (e) {
+        console.error("Error reading cart items:", e);
+      }
+    }
+
+    // 3. تحديث شارة الـ Navbar فوراً بالرقم الصحيح
+    const cartBadge = document.querySelector(".cart-count");
+    if (cartBadge) {
+      cartBadge.textContent = totalCount;
+    }
+  });
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const nav = document.getElementById("navbar");
+    
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 50) {
+        nav.classList.add("scrolled", "shadow-sm");
+      } else {
+        nav.classList.remove("scrolled", "shadow-sm");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

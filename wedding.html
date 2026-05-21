@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Collection | Veloura Atelier</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* تأمين تمدد الصفحة بالكامل ومنع أي مسافات بيضاء جانبية */
+    html, body {
+      margin: 0 !important;
+      padding: 0 !important;
+      width: 100% !important;
+      overflow-x: hidden !important;
+    }
+
+    /* البانر العلوي يملأ الكادر تماماً من الحافة إلى الحافة */
+    .perfect-hero {
+      width: 100% !important;
+      min-height: 55vh;
+      margin: 0 !important;
+      padding: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+    }
+
+    /* تثبيت كادر الصور الموحد لجميع الفساتين الـ 12 */
+    .wedding-img-container {
+      width: 100%;
+      height: 460px; /* الطول العالمي المتناسق والمثالي لعرض موديلات الفساتين */
+      overflow: hidden;
+      position: relative;
+      background-color: #f9f9f9;
+    }
+
+    .wedding-img-container img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important; /* تجبر الصورة على ملء الكادر بالكامل والقص الذكي للزيادات */
+      object-position: center top !important; /* التركيز على التفاصيل العلوية والصدر للفستان */
+      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* تأثير زوم فخم جداً عند تمرير الماوس فوق كرت الفستان */
+    .dress-card:hover .wedding-img-container img {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body class="wedding-page bg-light">
+
+<nav class="navbar navbar-expand-lg custom-navbar fixed-top transitions" id="navbar">
+  <div class="container">
+
+    <a class="navbar-brand logo" href="index.html">
+      Veloura Atelier
+    </a>
+
+    <div class="d-flex align-items-center gap-3 order-lg-last">
+      
+      <a href="cart.html" class="cart-icon position-relative text-decoration-none" aria-label="Shopping Cart">
+        <span class="fs-5">🛒</span>
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark cart-count">
+          2
+        </span>
+      </a>
+
+      <button class="navbar-toggler custom-toggler border-0"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="toggler-icon-bar"></span>
+        <span class="toggler-icon-bar"></span>
+        <span class="toggler-icon-bar"></span>
+      </button>
+
+    </div>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center gap-2">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="wedding.html">Wedding</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="engagement.html">Engagement</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="evening.html">Evening</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<main>
+  <section class="perfect-hero bg-dark text-white d-flex align-items-center justify-content-center text-center overflow-hidden" 
+           style="background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('images/wedding.jpg') center/cover no-repeat;">
+    
+    <div class="container px-4" style="padding-top: 60px;">
+      <span class="text-uppercase tracking-widest small text-secondary d-block mb-2" style="letter-spacing: 3px !important;">The Bridal Line</span>
+      <h1 class="display-3 fw-bold text-uppercase tracking-wider mb-2" style="font-family: 'Playfair Display', serif;">
+        Wedding Dresses
+      </h1>
+      <p class="lead fst-italic opacity-75 fs-5 mb-0" style="font-family: 'Playfair Display', serif;">
+        Pure white masterpieces crafted for your unforgettable day
+      </p>
+    </div>
+
+  </section>
+
+  <section class="dresses-section container py-5 my-5">
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding1.jpg" alt="Elegant White Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Elegant White Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Elegant wedding dress with lace details.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">6,000 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">S - M - L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Elegant White Dress', 6000, 'images/wedding1.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding2.jpg" alt="Princess Bridal Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Princess Bridal Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Luxury princess style wedding dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">8,000 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">M - L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Princess Bridal Dress', 8000, 'images/wedding2.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding3.jpg" alt="Classic Wedding Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Classic Wedding Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Classic white bridal dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">4,900 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">S - M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Classic Wedding Dress', 4900, 'images/wedding3.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding4.jpg" alt="Luxury Bride Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Luxury Bride Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Elegant luxury bridal dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">5,000 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">M - L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Luxury Bride Dress', 5000, 'images/wedding4.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding5.jpg" alt="Royal White Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Royal White Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Royal modern wedding dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">4,500 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">S - M - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Royal White Dress', 4500, 'images/wedding5.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding6.jpg" alt="Soft Lace Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Soft Lace Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Soft elegant lace dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">3,700 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">S - M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Soft Lace Dress', 3700, 'images/wedding6.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding7.jpg" alt="Modern Bridal Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Modern Bridal Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Modern stylish dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">4,800 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Modern Bridal Dress', 4800, 'images/wedding7.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding8.jpg" alt="Simple White Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Simple White Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Simple elegant dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">7,000 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">S - M - L</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Simple White Dress', 7000, 'images/wedding8.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding9.jpg" alt="Diamond Bridal Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Diamond Bridal Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Sparkling luxury dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">5,500 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Diamond Bridal Dress', 5500, 'images/wedding9.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding10.jpg" alt="Beautiful Bride Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Beautiful Bride Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Soft luxury fabric dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">10,000 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">S - M - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Beautiful Bride Dress', 10000, 'images/wedding10.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding11.jpg" alt="Golden White Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Golden White Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Golden elegant dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">6,700 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">M - L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Golden White Dress', 6700, 'images/wedding11.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="dress-card bg-white border-0 shadow-sm overflow-hidden h-100 d-flex flex-column text-center rounded-0">
+          <div class="wedding-img-container">
+            <img src="images/wedding12.jpg" alt="Luxury Queen Dress">
+          </div>
+          <div class="p-4 d-flex flex-column flex-grow-1">
+            <h3 class="h5 fw-bold mb-2" style="font-family: 'Playfair Display', serif;">Luxury Queen Dress</h3>
+            <p class="text-muted small mb-3 flex-grow-1">Queen long tail dress.</p>
+            <div class="mb-2">
+              <span class="text-dark fw-semibold d-block h5 mb-1">6,000 EGP</span>
+              <span class="badge bg-light text-muted border rounded-0 px-2 py-1" style="font-size: 11px; font-family: 'Poppins', sans-serif;">S - M - L - XL</span>
+            </div>
+            <button class="btn btn-dark w-100 rounded-0 mt-3 py-2 text-uppercase tracking-wide small fw-semibold" onclick="addToCart('Luxury Queen Dress', 6000, 'images/wedding12.jpg')">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="bg-dark text-white py-4 text-center">
+  <div class="container">
+    <p class="mb-0 small text-white-50">© 2026 Veloura Atelier | All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const nav = document.getElementById("navbar");
+    
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 50) {
+        nav.classList.add("scrolled", "shadow-sm");
+      } else {
+        nav.classList.remove("scrolled", "shadow-sm");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
